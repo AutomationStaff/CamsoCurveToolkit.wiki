@@ -1,1 +1,1 @@
-Camso Curve Toolkit is primarily developed with focus on automotive 3D-modeling. It can be used for working on car body design or building 3D-curve blueprints. Apart from tools for adding and editing curves in viweport, it contains curve-to-mesh builder functionality.
+Camso Curve Toolkit is primarily developed with focus on automotive 3D-modeling. It can be used for working on car body, building 3D-curve blueprints or other tasks. Apart from tools for adding and editing curves in viweport, it contains curve-to-mesh builder functionality.
