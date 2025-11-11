@@ -1,1 +1,0 @@
-The most basic curve built in 2 clicks - start and end. It can be used for connecting other curves.
