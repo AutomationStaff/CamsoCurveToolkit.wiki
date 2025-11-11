@@ -19,7 +19,7 @@ Builds a circle made of a polyline in 2 clicks - center and the radius. Its reso
 **Polyline Rectangle.**   
 Builds a rectangle made of a polyline in 2 clicks- start and end points of a diagonal. Not cyclic or closed - start and end points meet in the same position.
 
-**Preferences.**  
-_Resolution_ is a common parameter used by Bézier curve builders and Polyline Circle. Any new curve that has resolution will get it from there.  
-_Color_ property will be applied to any new curve, but it can only be visible when Blender is set _Viewport Shading-> Wireframe Color-> Object_
+**Preferences.**
+'Resolution' is a common property used by Bézier curve builders and Polyline Circle. Any new curve that has resolution will get it from there.  
+'_Color' property will be applied to any new curve, but it can only be visible when Blender is set _Viewport Shading-> Wireframe Color-> Object_
 
